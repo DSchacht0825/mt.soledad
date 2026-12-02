@@ -177,19 +177,30 @@ const Home = () => {
         </motion.div>
       </section>
 
-      {/* Installation Service Section */}
+      {/* Night of Worship Section */}
       <section className="section-container bg-white">
         <div className="max-w-4xl mx-auto">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300"
+            className="relative rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300"
           >
             <img
-              src="/Installation graphic.png"
-              alt="The Installation of the Rev. Dr. Markus Watson — a worship service of the Presbytery of San Diego, Sunday, November 15, 2pm, at Mount Soledad Presbyterian Church"
+              src="/Watercolor Night of Worship Invitation.png"
+              alt="Night of Worship — join us for a time of worship, prayer and reflection. Tuesday, December 8th, 5:30–7:30 PM, MSPC Church. Dinner and childcare provided. Please RSVP for dinner."
+              width="1448"
+              height="1086"
               className="w-full h-auto"
+            />
+            {/* Clickable area over the "Click to RSVP" button in the graphic */}
+            <a
+              href="https://www.evite.com/event/000DIIAE4SKDAADZ2EPR4RIR7A2WJQ?utm_campaign=send_sharable_link&utm_source=evitelink&utm_medium=sharable_invite"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Click to RSVP for Night of Worship (opens Evite in a new tab)"
+              className="absolute rounded-full"
+              style={{ left: '68.8%', top: '60%', width: '24%', height: '10.4%' }}
             />
           </motion.div>
         </div>
