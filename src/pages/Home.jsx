@@ -177,26 +177,6 @@ const Home = () => {
         </motion.div>
       </section>
 
-      {/* Christmas Eve Section */}
-      <section className="section-container bg-white">
-        <div className="max-w-4xl mx-auto">
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            className="rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300"
-          >
-            <img
-              src="/christmas-eve-candlelight-2026.jpg"
-              alt="Christmas Eve Candlelight Service — December 24, 5 PM, at Mount Soledad Presbyterian Church"
-              width="1179"
-              height="664"
-              className="w-full h-auto"
-            />
-          </motion.div>
-        </div>
-      </section>
-
       {/* Quick Info Section */}
       <section className="section-container bg-gray-50">
         <div className="grid md:grid-cols-3 gap-8">
